@@ -6,7 +6,7 @@
 
 **And haere's the urllib2 [docs page](https://docs.python.org/2/library/urllib2.html) if you want to play around.**
 
-**So, that's it; Stay hapy and always remember**
+**So, that's it; Stay hapy and always remember,**
 
 >You're special, so very special.
 
